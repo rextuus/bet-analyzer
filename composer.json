@@ -13,7 +13,7 @@
         "dragonmantank/cron-expression": "^3.3",
       "easycorp/easyadmin-bundle": "^4.29",
       "fortawesome/font-awesome": "6.5.2",
-      "guzzlehttp/guzzle": "^7.17",
+      "guzzlehttp/guzzle": "^7.19.1",
         "knplabs/knp-paginator-bundle": "^6.3",
       "markrogoyski/math-php": "^2.10",
         "phpdocumentor/reflection-docblock": "^5.3",
